@@ -5,3 +5,8 @@ __pycache__/
 .DS_Store
 dist/
 .vite/
+data/*.sqlite
+data/*.sqlite-*
+~$*
+presentation/~$*
+presentation/*.backup-*.pptx

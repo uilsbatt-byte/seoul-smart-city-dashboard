@@ -32,7 +32,56 @@ body {
     grid-template-columns: 1fr !important;
   }
 
+  .header-controls {
+    align-items: stretch !important;
+    width: 100%;
+  }
+
+  .area-controls {
+    justify-content: flex-start !important;
+  }
+
+  .area-controls button {
+    flex: 1 1 140px;
+  }
+
+  .cards-grid,
+  .charts-grid,
+  .operational-grid,
+  .map-panel {
+    grid-template-columns: 1fr !important;
+  }
+
+  .command-strip {
+    grid-template-columns: 1fr !important;
+  }
+
+  .coverage-panel {
+    grid-template-columns: 1fr !important;
+  }
+
+  .status-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .incident-summary-grid {
+    grid-template-columns: 1fr !important;
+  }
+
   .recharts-wrapper {
     font-size: 12px;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 1180px) {
+  .cards-grid,
+  .charts-grid,
+  .operational-grid,
+  .map-panel {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .map-panel {
+    grid-template-columns: minmax(260px, 0.7fr) minmax(360px, 1.3fr) !important;
   }
 }
